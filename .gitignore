@@ -1,0 +1,7 @@
+Gemfile.lock
+*.gem
+tmp/
+gemfiles/*.lock
+gemfiles/vendor
+stdout
+.DS_Store
